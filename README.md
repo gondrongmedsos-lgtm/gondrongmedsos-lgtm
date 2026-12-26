@@ -6,7 +6,7 @@ Outside day-to-day product work, I build small read-only Web3 accounting tools a
 
 ## Featured projects
 
-- [rentsweep](https://github.com/gondrongmedsos-lgtm/rentsweep) ([live demo](https://gondrongmedsos-lgtm.github.io/rentsweep/)): Read-only Solana rent audit ledger built for the Superteam Vietnam Build Station Winter Challenge. Audits SPL Token and Token-2022 accounts via JSON-RPC with chained voucher references, protocol guards (frozen, closeAuthority, withheldAmount), 12-closes/tx MTU batching, and CSV/CLI export.
+- [rentsweep](https://github.com/gondrongmedsos-lgtm/rentsweep) ([live demo](https://wandimaulana.cv/rentsweep/)): Read-only Solana rent audit ledger built for the Superteam Vietnam Build Station Winter Challenge. Audits SPL Token and Token-2022 accounts via JSON-RPC with chained voucher references, protocol guards (frozen, closeAuthority, withheldAmount), 12-closes/tx MTU batching, and CSV/CLI export.
 - [gondrongmedsos-lgtm.github.io](https://github.com/gondrongmedsos-lgtm/gondrongmedsos-lgtm.github.io) ([wandimaulana.cv](https://wandimaulana.cv)): Personal portfolio, CV, and project archive covering WMS architecture, operations consulting, Solana work, and QA.
 - [backyardgarage31.cv](https://backyardgarage31.cv): Live custom web app built end to end, with an interactive motorcycle body and wheel paint simulator and direct WhatsApp order routing.
 
